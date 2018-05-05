@@ -12,6 +12,7 @@
 ###如果想安装7.1
 
 `yum-config-manager --enable remi-php71   [Install PHP 7.1]`
+
 ###如果想安装7.2
 
 `yum-config-manager --enable remi-php72   [Install PHP 7.2]`
